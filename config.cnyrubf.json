@@ -1,0 +1,31 @@
+{
+  "input_txt": "data/CNYRUBF.txt",
+  "default_ticker": "CNYRUBF",
+  "close_column": "close",
+  "output_dir": "results/cnyrubf",
+  "models": [
+    {
+      "key": "chronos_bolt_tiny",
+      "model_name": "amazon/chronos-bolt-tiny"
+    },
+    {
+      "key": "chronos_3_tiny",
+      "model_name": "amazon/chronos-3-tiny"
+    },
+    {
+      "key": "chronos_3_small",
+      "model_name": "amazon/chronos-3-small"
+    }
+  ],
+  "device": "cpu",
+  "context_length": 64,
+  "prediction_length": 5,
+  "forecast_stride": 5,
+  "max_forecasts": null,
+  "sma_short": 10,
+  "sma_long": 30,
+  "transaction_cost_bps": 5,
+  "test_fraction": 0.2,
+  "periods_per_year": 252,
+  "risk_free_rate": 0.0
+}

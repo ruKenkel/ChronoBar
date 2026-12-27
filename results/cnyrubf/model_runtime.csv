@@ -1,0 +1,4 @@
+model_key,model_name,forecasts,load_seconds,forecast_seconds,total_seconds
+chronos_bolt_tiny,amazon/chronos-bolt-tiny,48,6.740078800008632,0.4920577999437228,7.232136599952355
+chronos_3_tiny,amazon/chronos-3-tiny,48,0.4300275999121368,1.8319126000860706,2.2619401999982074
+chronos_3_small,amazon/chronos-3-small,48,9.700891699991189,9.244646499981172,18.94553819997236

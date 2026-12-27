@@ -1,0 +1,18 @@
+{
+  "input_txt": "data/prices.example.txt",
+  "default_ticker": "SYNTHETIC",
+  "close_column": "close",
+  "output_dir": "results/smoke",
+  "model_name": "amazon/chronos-bolt-tiny",
+  "device": "cpu",
+  "context_length": 32,
+  "prediction_length": 3,
+  "forecast_stride": 5,
+  "max_forecasts": 1,
+  "sma_short": 5,
+  "sma_long": 15,
+  "transaction_cost_bps": 5,
+  "test_fraction": 0.2,
+  "periods_per_year": 252,
+  "risk_free_rate": 0.0
+}

@@ -1,0 +1,18 @@
+{
+  "input_txt": "data/prices.example.txt",
+  "default_ticker": "SYNTHETIC",
+  "close_column": "close",
+  "output_dir": "results",
+  "model_name": "amazon/chronos-bolt-base",
+  "device": "cpu",
+  "context_length": 64,
+  "prediction_length": 5,
+  "forecast_stride": 5,
+  "max_forecasts": null,
+  "sma_short": 10,
+  "sma_long": 30,
+  "transaction_cost_bps": 5,
+  "test_fraction": 0.2,
+  "periods_per_year": 252,
+  "risk_free_rate": 0.0
+}
